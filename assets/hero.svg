@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="100%" height="100%" role="img" aria-label="React Native Interview Preparation Banner">
+  <defs>
+    <!-- Background Radial Gradient for spotlight effect -->
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%" fx="50%" fy="45%">
+      <stop offset="0%" stop-color="#0e2446"/>
+      <stop offset="50%" stop-color="#061225"/>
+      <stop offset="100%" stop-color="#030713"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="750" fill="url(#bg)"/>
+
+  <!-- Title Section -->
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="middle">
+    <!-- Main Title: REACT NATIVE INTERVIEW -->
+    <text x="600" y="190" fill="#61dafb" font-size="64" font-weight="800" letter-spacing="3">REACT NATIVE INTERVIEW</text>
+    
+    <!-- Title Line 2: PREPARATION -->
+    <text x="600" y="270" fill="#61dafb" font-size="64" font-weight="800" letter-spacing="3">PREPARATION</text>
+    
+    <!-- Subtitle: For Entry, Mid-level, Senior Developers & App Architect -->
+    <text x="600" y="340" fill="#8fa0b5" font-size="24" font-weight="500" letter-spacing="1">For Entry, Mid-level, Senior Developers &amp; App Architect</text>
+  </g>
+
+  <!-- Central React Native Logo -->
+  <g transform="translate(600, 510)" stroke="#61dafb" fill="none" stroke-linecap="round">
+    <!-- Outer Glow Ellipses -->
+    <ellipse rx="105" ry="40" stroke-width="12" opacity="0.25" />
+    <ellipse rx="105" ry="40" stroke-width="12" opacity="0.25" transform="rotate(60)" />
+    <ellipse rx="105" ry="40" stroke-width="12" opacity="0.25" transform="rotate(120)" />
+    
+    <!-- Sharp Inner Ellipses -->
+    <ellipse rx="105" ry="40" stroke-width="6" />
+    <ellipse rx="105" ry="40" stroke-width="6" transform="rotate(60)" />
+    <ellipse rx="105" ry="40" stroke-width="6" transform="rotate(120)" />
+    
+    <!-- Nucleus -->
+    <circle r="18" fill="#61dafb" stroke="none" />
+  </g>
+
+  <!-- Author Info (Bottom Right) -->
+  <g font-family="system-ui, -apple-system, sans-serif" text-anchor="end">
+    <!-- Author Name -->
+    <text x="1120" y="670" fill="#ffffff" opacity="0.95" font-size="24" font-weight="600" letter-spacing="0.5">Mukund Jogi</text>
+    <!-- Author Role -->
+    <text x="1120" y="705" fill="#8fa0b5" font-size="20" font-weight="400" letter-spacing="0.5">Mobile App Specialist</text>
+  </g>
+</svg>
